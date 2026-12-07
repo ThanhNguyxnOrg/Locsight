@@ -247,3 +247,24 @@ This release marks the initial stable launch of **Locsight** (formerly Codebase 
 
 - stage release assets from the selected Tauri target (#107) ([5db8d9d](https://github.com/ThanhNguyxnOrg/Locsight/commit/5db8d9d08ff4c8e149797dd90c7dcdd85d87ee09))
 
+## [2.2.4] - 2026-12-06
+
+### Other changes
+
+- deps(npm): bump @tauri-apps/cli (#109) ([f3c8d54](https://github.com/ThanhNguyxnOrg/Locsight/commit/f3c8d5492ee2e7c46e203c8a31ce77ff4b4735b7))
+- deps(npm): bump lucide-react (#110) ([66690f5](https://github.com/ThanhNguyxnOrg/Locsight/commit/66690f58bf3d6b59f21fea2b2597944ea8a5dab3))
+- ci: reserve installer packaging for releases (#108) ([97bc6a0](https://github.com/ThanhNguyxnOrg/Locsight/commit/97bc6a0fcef840f80868226df04c67b66af73658))
+- deps(cargo): bump the analysis-engine group in /src-tauri with 2 updates (#113) ([f895309](https://github.com/ThanhNguyxnOrg/Locsight/commit/f8953096d5d7ca13f9a6e32216777c1dd64ac1c0))
+- deps(npm): bump vite from 8.3.8 to 8.4.0 in the dev-tooling group (#114) ([0a2dde2](https://github.com/ThanhNguyxnOrg/Locsight/commit/0a2dde2d61d165855748d467aa8fd2712624fe33))
+- deps(cargo): bump the rust-minor-patch group across 1 directory with 2 updates (#116) ([cd603ea](https://github.com/ThanhNguyxnOrg/Locsight/commit/cd603ea2e6fbec68539774073548c9b2e5f61597))
+- deps(npm): bump the npm-minor-patch group with 2 updates (#115) ([d43b7da](https://github.com/ThanhNguyxnOrg/Locsight/commit/d43b7daac956802b179f7b1927ab9e9ef6483b3d))
+- deps(npm): bump recharts (#112) ([6e646a2](https://github.com/ThanhNguyxnOrg/Locsight/commit/6e646a2698b11e5b51405fa3331a1bdb4fa32330))
+- deps(npm): bump @types/react (#111) ([405a3b0](https://github.com/ThanhNguyxnOrg/Locsight/commit/405a3b0a280cdae5bccaecde655ab50ca9f5c937))
+- deps(cargo): bump cookie from 0.18.1 to 0.18.3 in /src-tauri (#117) ([d8d6b3b](https://github.com/ThanhNguyxnOrg/Locsight/commit/d8d6b3b88c9d600bea3b4b2b98a1b77ab46b20c7))
+- Patch vulnerable Rust dependencies ([1034282](https://github.com/ThanhNguyxnOrg/Locsight/commit/103428277c447b81409824a19a33373ad90578e4))
+- deps(cargo): bump sha2 in /src-tauri in the analysis-engine group (#120) ([e766450](https://github.com/ThanhNguyxnOrg/Locsight/commit/e7664508a28f2c56cb058ab02bafd710a33bbee6))
+- deps(npm): bump recharts (#119) ([7f875ee](https://github.com/ThanhNguyxnOrg/Locsight/commit/7f875ee93c57eac6edebcd964e7f90b08c907366))
+- deps(npm): bump the dev-tooling group with 2 updates (#122) ([57d94b4](https://github.com/ThanhNguyxnOrg/Locsight/commit/57d94b437efc18d32738804da5aaf1049b5a7141))
+- deps(npm): bump the tauri-api group with 3 updates (#121) ([3527047](https://github.com/ThanhNguyxnOrg/Locsight/commit/3527047cf135e676a97bfb56b106b4ec49979cbd))
+- deps(npm): bump the npm-minor-patch group across 1 directory with 2 updates (#123) ([f795831](https://github.com/ThanhNguyxnOrg/Locsight/commit/f795831d1fba094a7551c30c723ca7308a3caa1f))
+
