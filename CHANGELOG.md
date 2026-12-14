@@ -274,3 +274,12 @@ This release marks the initial stable launch of **Locsight** (formerly Codebase 
 
 - align Rust tauri and plugin-dialog crate versions with npm packages (#125) ([f87e853](https://github.com/ThanhNguyxnOrg/Locsight/commit/f87e853500079b90518695c84fb151fc7bba9fe0))
 
+## [2.2.6] - 2026-12-14
+
+### Other changes
+
+- deps(npm): bump the npm-minor-patch group with 3 updates (#130) ([32655da](https://github.com/ThanhNguyxnOrg/Locsight/commit/32655daf3d7f466288f22d2649e0a6d5cc272776))
+- deps(cargo): bump serde in /src-tauri in the serialization group (#127) ([06826f2](https://github.com/ThanhNguyxnOrg/Locsight/commit/06826f2593e334389e2806073053d50ae60203c4))
+- deps(npm): bump vite from 8.4.1 to 8.4.2 in the dev-tooling group (#129) ([fd41389](https://github.com/ThanhNguyxnOrg/Locsight/commit/fd41389d1f3319ca7e504bdeb7dc10ccde2e5f70))
+- deps(cargo): bump walkdir from 2.5.1 to 3.1.0 in /src-tauri (#128) ([2d418c2](https://github.com/ThanhNguyxnOrg/Locsight/commit/2d418c22a6de4e575dec24cb039a2c573e0f6fb9))
+
