@@ -283,3 +283,14 @@ This release marks the initial stable launch of **Locsight** (formerly Codebase 
 - deps(npm): bump vite from 8.4.1 to 8.4.2 in the dev-tooling group (#129) ([fd41389](https://github.com/ThanhNguyxnOrg/Locsight/commit/fd41389d1f3319ca7e504bdeb7dc10ccde2e5f70))
 - deps(cargo): bump walkdir from 2.5.1 to 3.1.0 in /src-tauri (#128) ([2d418c2](https://github.com/ThanhNguyxnOrg/Locsight/commit/2d418c22a6de4e575dec24cb039a2c573e0f6fb9))
 
+## [2.2.7] - 2026-12-20
+
+### Other changes
+
+- deps(npm): bump @types/react from 19.3.3 to 19.3.4 in the react group (#132) ([754b38d](https://github.com/ThanhNguyxnOrg/Locsight/commit/754b38d489ab008e91a7461e8fc5db6f5571f2e1))
+- deps(npm): bump vite from 8.4.2 to 8.4.4 in the dev-tooling group (#136) ([d65958f](https://github.com/ThanhNguyxnOrg/Locsight/commit/d65958f91f9ea8a3b1c9d2587a1e79aabacb66a3))
+- deps(cargo): bump walkdir in /src-tauri in the analysis-engine group (#135) ([f66e8c5](https://github.com/ThanhNguyxnOrg/Locsight/commit/f66e8c541374435e3403ec52b36e961454657fe1))
+- deps(cargo): bump the tauri-ecosystem group in /src-tauri with 2 updates (#134) ([c78f7e2](https://github.com/ThanhNguyxnOrg/Locsight/commit/c78f7e2f8aa490d0761ddf75d12235f4a037e8af))
+- deps(npm): bump the npm-minor-patch group with 4 updates (#137) ([48074c3](https://github.com/ThanhNguyxnOrg/Locsight/commit/48074c311d9620a6fb3f40ebcc0ec51e83eaf9a5))
+- deps(npm): bump @tauri-apps/cli (#133) ([4f6a6e7](https://github.com/ThanhNguyxnOrg/Locsight/commit/4f6a6e7ba0d045cb5cba2155e7c1962e957ab923))
+
