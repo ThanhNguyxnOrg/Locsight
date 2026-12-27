@@ -294,3 +294,9 @@ This release marks the initial stable launch of **Locsight** (formerly Codebase 
 - deps(npm): bump the npm-minor-patch group with 4 updates (#137) ([48074c3](https://github.com/ThanhNguyxnOrg/Locsight/commit/48074c311d9620a6fb3f40ebcc0ec51e83eaf9a5))
 - deps(npm): bump @tauri-apps/cli (#133) ([4f6a6e7](https://github.com/ThanhNguyxnOrg/Locsight/commit/4f6a6e7ba0d045cb5cba2155e7c1962e957ab923))
 
+## [2.2.8] - 2026-12-27
+
+### Other changes
+
+- deps(npm): bump the dev-tooling group with 3 updates (#139) ([801bc74](https://github.com/ThanhNguyxnOrg/Locsight/commit/801bc74fe5061370a232075a2df1627e14db7b2a))
+
