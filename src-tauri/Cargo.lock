@@ -1858,7 +1858,7 @@ dependencies = [
 
 [[package]]
 name = "locsight"
-version = "2.2.7"
+version = "2.2.8"
 dependencies = [
  "globset",
  "hex",
